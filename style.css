@@ -1,0 +1,603 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+/* #region Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  align-items: center;
+  padding: 15px 50px;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: fixed;
+  z-index: 9999;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-weight: bold;
+  font-size: 20px;
+  color: #111827;
+}
+
+.logo span {
+  color: #000;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+  font-size: 16px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #111827;
+  font-weight: 500;
+}
+
+.search-bar {
+  flex: 1;
+  max-width: 400px;
+  margin: 0 30px;
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-post {
+  background-color: #111827;
+  color: white;
+}
+
+.btn-login {
+  background: #fff;
+  border: 1px solid #111827;
+  color: #111827;
+}
+
+.btn-signup {
+  background-color: #111827;
+  color: #fff;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #fff;
+  border-radius: 10px;
+  width: 350px;
+  padding: 30px;
+  position: relative;
+  background: linear-gradient(180deg, #ffffff, #f9f9f9);
+}
+
+.modal-header {
+  background: linear-gradient(to right, #007bff, #ff00cc);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 10px 10px 0 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: -30px -30px 20px -30px;
+}
+
+.modal-header h3 {
+  font-size: 16px;
+}
+
+.close {
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.modal input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.modal button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  background: linear-gradient(to right, #7f00ff, #e100ff);
+  color: white;
+}
+
+.signup-link {
+  margin-top: 15px;
+  text-align: center;
+}
+
+.signup-link a {
+  color: #7f00ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* #endregion Header */
+
+/* #region Hero Section */
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.hero-container {
+  margin-top: 60px;
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: bold;
+  color: #111827;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 1120px;
+  color: #555;
+  margin: 0 auto 40px;
+}
+
+/* Placeholder Box */
+.hero-image {
+  width: 620px;
+  height: 350px;
+  background-image: url(./images/hero_img.jpg);
+  border-image: fill;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 40px auto;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+
+/* Buttons */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s ease;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: #1d4ed8;
+}
+
+.btn-outline {
+  background: #fff;
+  border: 2px solid #2563eb;
+  color: #2563eb;
+}
+
+.btn-outline:hover {
+  background: #2563eb;
+  color: #fff;
+}
+
+/* #endregion Hero Section */
+
+/* #region Features Section */
+.features-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px 20px 40px;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.feature-card .icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.feature-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Support Section */
+.support {
+  text-align: center;
+  margin: 30px 20px;
+}
+
+.support h2 {
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.pet-tags {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: default;
+}
+
+/* Tag Colors */
+.cats {
+  background: #ffeec9;
+  color: #d97706;
+}
+
+.dogs {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.birds {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.fish {
+  background: #e0f2fe;
+  color: #0284c7;
+}
+
+.rabbits {
+  background: #fde2e7;
+  color: #db2777;
+}
+
+.hamsters {
+  background: #fef9c3;
+  color: #ca8a04;
+}
+
+.reptiles {
+  background: #d1fae5;
+  color: #059669;
+}
+
+/* #endregion Features Section */
+
+/* #region About Section */
+.about {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about-container {
+  margin-top: 60px;
+}
+
+.about h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about .title {
+  max-width: 700px;
+  margin: 0 auto 50px auto;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+/* #region Cards container */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Single card */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  /* space between cards */
+  flex-wrap: wrap;
+  /* responsive: wrap on smaller screens */
+  padding: 20px;
+}
+
+.card {
+  position: relative;
+  width: 250px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.image-wrap {
+  width: 100%;
+  height: 320px;
+  overflow: hidden;
+}
+
+.image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.content-wrap {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 30px;
+  color: #fff;
+  z-index: 1;
+}
+
+/* Background shadow effect */
+.content-wrap::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.7), transparent);
+  z-index: -1;
+}
+
+.card-title {
+  font-size: 18px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.card-text {
+  font-size: 14px;
+  margin: 2px 0 0;
+  opacity: 0.9;
+}
+
+/* #endregion Cards container */
+
+
+/* #region === Mission & Values === */
+.mission-values {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.mv-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.mv-item {
+  max-width: 450px;
+}
+
+.mv-icon {
+  font-size: 45px;
+  margin-bottom: 15px;
+}
+
+.mv-item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.mv-item p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* #endregion === Mission & Values === */
+
+/* #region=== Why We Built === */
+.why {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.why h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.why-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.why-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+}
+
+.why-icon {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.why-card h4 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+}
+
+.why-card p {
+  color: #555;
+  line-height: 1.5;
+}
+
+/* #endregion=== Why We Built === */
+
+/* #region === Join Community === */
+.join {
+  padding: 70px 20px;
+}
+
+.join-box {
+  background: #fff;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.join-box h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.join-box p {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+.tags {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.tags span {
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Colors for icons (optional) */
+.orange {
+  color: #ff9800;
+}
+
+.purple {
+  color: #8e44ad;
+}
+
+.blue {
+  color: #3498db;
+}
+
+/* #endregion === Join Community === */
+
+/* #endregion About Section */
+
+
+footer {
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  color: #555;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
